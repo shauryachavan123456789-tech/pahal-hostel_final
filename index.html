@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pahal Girls Hostel | Premium Stay in Latur</title>
+  <link rel="stylesheet" href="hostel.css">
+</head>
+
+<body>
+
+<nav>
+  <div class="nav-title">
+    <h2>PAHAL GIRLS HOSTEL <br><span>MANAGED BY SANSKRUTI HOSTELS</span></h2>
+  </div>
+</nav>
+
+<section class="hero">
+  <div class="hero-content">
+    <h1 class="hero-title">Pahal Girls Hostel</h1>
+    <p class="hero-subtitle">Safe, Premium & Comfortable Stay in Latur</p>
+    <div class="hero-buttons">
+      <a href="tel:8830575044" class="btn call">Call Us</a>
+      <a href="https://wa.me/918830575044" class="btn whatsapp pulse">WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<section class="section booking-section">
+  <h2 class="reveal">Book Your Stay</h2>
+  <form class="reveal" onsubmit="sendBooking(event)">
+    <input type="text" id="name" placeholder="Full Name" required>
+    <input type="tel" id="mobile" placeholder="Mobile Number" required>
+    <select id="room" required>
+      <option value="" disabled selected>Select Room Type</option>
+      <option value="Double Sharing">Double Sharing</option>
+      <option value="Triple Sharing">Triple Sharing</option>
+    </select>
+    <button type="submit" class="btn submit-btn">Confirm via WhatsApp</button>
+  </form>
+</section>
+
+<section class="section bg-light">
+  <h2 class="reveal">✨ Premium Facilities</h2>
+  <div class="facilities-grid">
+    <div class="facility reveal">📶 High-Speed WiFi</div>
+    <div class="facility reveal">🚿 Attached Bathrooms</div>
+    <div class="facility reveal">🚐 Tuition Transport Vehicle</div>
+    <div class="facility reveal">🍽️ Hygienic Dining Area</div>
+    <div class="facility reveal">📚 Peaceful Reading Room</div>
+    <div class="facility reveal">💧 24/7 RO Water Supply</div>
+    <div class="facility reveal">🔒 Top-Tier Security</div>
+    <div class="facility reveal">🛎️ 24/7 Reception</div>
+    <div class="facility reveal">📍 Close to Coachings</div>
+    <div class="facility reveal">🆔 Secure Biometric Entry</div>
+    <div class="facility reveal">📹 24/7 CCTV Surveillance</div>
+    <div class="facility reveal">🏥 Instant Medical Facility</div>
+  </div>
+</section>
+
+<section class="section">
+  <h2 class="reveal">🍽️ Weekly Mess Menu</h2>
+  <p class="reveal" style="color: var(--text-light); margin-bottom: 20px;">Home-cooked, nutritious, and hygienic meals every day.</p>
+  
+  <div class="menu-container reveal">
+    <div class="menu-tabs">
+      <button class="tab-btn active" onclick="openMenu(event, 'Mon')">Mon</button>
+      <button class="tab-btn" onclick="openMenu(event, 'Tue')">Tue</button>
+      <button class="tab-btn" onclick="openMenu(event, 'Wed')">Wed</button>
+      <button class="tab-btn" onclick="openMenu(event, 'Thu')">Thu</button>
+      <button class="tab-btn" onclick="openMenu(event, 'Fri')">Fri</button>
+      <button class="tab-btn" onclick="openMenu(event, 'Sat')">Sat</button>
+      <button class="tab-btn" onclick="openMenu(event, 'Sun')">Sun</button>
+    </div>
+
+    <div id="Mon" class="tab-content" style="display: block;">
+      <div class="meal"><strong>🌅 Breakfast:</strong> Poha & Tea/Milk</div>
+      <div class="meal"><strong>🍱 Lunch:</strong> Roti, Dal Fry, Jeera Rice, Cabbage Sabzi</div>
+      <div class="meal"><strong>🌙 Dinner:</strong> Bhakri/Roti, Paneer Masala, Rice, Salad</div>
+    </div>
+    <div id="Tue" class="tab-content">
+      <div class="meal"><strong>🌅 Breakfast:</strong> Upma & Tea/Milk</div>
+      <div class="meal"><strong>🍱 Lunch:</strong> Roti, Toor Dal, Rice, Bhindi Fry</div>
+      <div class="meal"><strong>🌙 Dinner:</strong> Roti, Chana Masala, Jeera Rice, Pickle</div>
+    </div>
+    <div id="Wed" class="tab-content">
+      <div class="meal"><strong>🌅 Breakfast:</strong> Idli Sambar & Tea</div>
+      <div class="meal"><strong>🍱 Lunch:</strong> Roti, Moong Dal, Rice, Aloo Gobi</div>
+      <div class="meal"><strong>🌙 Dinner:</strong> Special Veg Pulao, Raita, Papad</div>
+    </div>
+    <div id="Thu" class="tab-content">
+      <div class="meal"><strong>🌅 Breakfast:</strong> Aloo Paratha & Curd</div>
+      <div class="meal"><strong>🍱 Lunch:</strong> Roti, Dal Tadka, Rice, Mix Veg</div>
+      <div class="meal"><strong>🌙 Dinner:</strong> Roti, Matar Paneer, Rice, Sweet</div>
+    </div>
+    <div id="Fri" class="tab-content">
+      <div class="meal"><strong>🌅 Breakfast:</strong> Misal Pav & Tea</div>
+      <div class="meal"><strong>🍱 Lunch:</strong> Roti, Dal, Rice, Capsicum Besan</div>
+      <div class="meal"><strong>🌙 Dinner:</strong> Roti, Soyabean Chilli, Fried Rice</div>
+    </div>
+    <div id="Sat" class="tab-content">
+      <div class="meal"><strong>🌅 Breakfast:</strong> Puri Sabzi & Tea</div>
+      <div class="meal"><strong>🍱 Lunch:</strong> Roti, Kadhi Pakora, Jeera Rice</div>
+      <div class="meal"><strong>🌙 Dinner:</strong> Pav Bhaji, Tawa Pulao, Salad</div>
+    </div>
+    <div id="Sun" class="tab-content">
+      <div class="meal"><strong>🌅 Breakfast:</strong> Dosa / Uttapam & Chutney</div>
+      <div class="meal"><strong>🍱 Lunch:</strong> Special Sunday Thali</div>
+      <div class="meal"><strong>🌙 Dinner:</strong> Light Dinner (Khichdi Kadhi)</div>
+    </div>
+  </div>
+</section>
+
+<section class="section bg-light">
+  <h2 class="reveal">📍 Prime Location & Transport</h2>
+  <p class="reveal" style="color: var(--text-light); margin-bottom: 20px;">Save travel time with our daily pick & drop vehicle.</p>
+  
+  <div class="distance-grid reveal">
+    <div class="dist-card">
+      <span class="dist-icon">🚐</span>
+      <h4>Daily Transport</h4>
+      <p>Vehicle for Tuition Pick & Drop</p>
+    </div>
+    <div class="dist-card">
+      <span class="dist-icon">📚</span>
+      <h4>Major Coachings</h4>
+      <p>5 - 10 Mins walk</p>
+    </div>
+    <div class="dist-card">
+      <span class="dist-icon">🚌</span>
+      <h4>Bus Stand</h4>
+      <p>10 Mins auto ride</p>
+    </div>
+    <div class="dist-card">
+      <span class="dist-icon">🛒</span>
+      <h4>Supermarkets</h4>
+      <p>5 Mins walk</p>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <h2 class="reveal">📸 Gallery</h2>
+  <div class="gallery">
+    <img src="1.jpeg" alt="Pahal Girls Hostel Space" class="reveal">
+    <img src="2.jpeg" alt="Pahal Girls Hostel Clean Rooms" class="reveal">
+    <img src="3.jpeg" alt="Pahal Girls Hostel Dining" class="reveal">
+    <img src="4.jpeg" alt="Pahal Girls Hostel Reading Area" class="reveal">
+    <img src="5.jpeg" alt="Pahal Girls Hostel Exterior" class="reveal">
+    <img src="6.jpeg" alt="Pahal Girls Hostel Interior" class="reveal">
+    <img src="7.jpeg" alt="Pahal Girls Hostel Washroom" class="reveal">
+    <img src="8.jpeg" alt="Pahal Girls Hostel Security" class="reveal">
+    <img src="9.jpeg" alt="Pahal Girls Hostel Common Area" class="reveal">
+    <img src="10.jpeg" alt="Pahal Girls Hostel Study Area" class="reveal">
+  </div>
+</section>
+
+<section class="section bg-light">
+  <h2 class="reveal">💬 What Residents Say</h2>
+  <div class="review-wrapper reveal">
+    <div class="review-box" id="review"></div>
+  </div>
+</section>
+
+<section class="section">
+  <h2 class="reveal">❓ Frequently Asked Questions</h2>
+  <div class="faq-container reveal">
+    <div class="faq-item" onclick="toggle(this)">
+      <div class="faq-question">Is the hostel safe for girls?</div>
+      <p>Yes, absolutely. We ensure top-tier safety with 24/7 CCTV monitoring, secure biometric entry, and a safe, peaceful environment.</p>
+    </div>
+    <div class="faq-item" onclick="toggle(this)">
+      <div class="faq-question">Do you provide food?</div>
+      <p>Yes, highly hygienic, nutritious, and home-like food is provided daily in our dedicated dining area.</p>
+    </div>
+    <div class="faq-item" onclick="toggle(this)">
+      <div class="faq-question">Do you offer transport to classes?</div>
+      <p>Yes! We have a dedicated vehicle for daily student pick-up and drop-off to major tuition centers.</p>
+    </div>
+    <div class="faq-item" onclick="toggle(this)">
+      <div class="faq-question">Is WiFi available?</div>
+      <p>High-speed WiFi is available 24/7 throughout the hostel premises for seamless studying and browsing.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section bg-light">
+  <h2 class="reveal">📞 Contact & Address</h2>
+  <div class="location-box reveal">
+    <p><strong>Address:</strong><br>
+    Thakre Chowk, Rabindranath Tagore Nagar,<br>
+    Narayan Nagar, Latur, Maharashtra 413512</p>
+    <p><strong>Phone:</strong><br>
+    📞 8830575044 <br>
+    📞 7218403139 / 8975650610</p>
+  </div>
+  <iframe class="reveal" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3785.494793836794!2d76.57723221539207!3d18.3986429874797!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcf83ec0e38eb4b%3A0x8e83b4b8b54378f!2sLatur%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1699999999999!5m2!1sen!2sin" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+</section>
+
+<div id="popup">
+  <div class="popup-box">
+    <h3>Booking Initiated ✅</h3>
+    <p>Redirecting you to WhatsApp to complete your booking...</p>
+    <button class="btn" onclick="closePopup()">Close</button>
+  </div>
+</div>
+
+<script src="hostel.js"></script>
+</body>
+</html>
